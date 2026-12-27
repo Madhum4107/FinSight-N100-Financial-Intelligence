@@ -140,8 +140,13 @@ The **Nifty 100 Financial Intelligence Platform** is an enterprise-grade, fully 
 
 ## 🌐 Live Deployment & Running Locally
 
-### 🔗 Access the Dashboard
-Run the dashboard locally using the setup instructions below.
+### 🔗 Live Dashboard
+
+**Live URL:** [Open FinSight N100 Dashboard](https://finsight-n100-financial-intelligence-vdqmuqt9jd6yn67gtfilfx.streamlit.app/)
+
+The dashboard is deployed on Streamlit Community Cloud and is accessible through the live link above.
+
+### 💻 Running the Platform Locally
 
 ### 💻 Running the Platform Locally
 This project features a fully interactive 9-screen multi-page Streamlit application powered by a FastAPI backend. You need two terminal windows to run the platform locally.
