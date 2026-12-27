@@ -5,6 +5,8 @@
 # FinSight N100 | Nifty 100 Financial Intelligence Platform
 ### Enterprise-Grade Financial Analytics, REST API & Business Intelligence Solution
 
+**Portfolio Maintainer:** Madhumitha M · [GitHub](https://github.com/Madhum4107) · [LinkedIn](https://www.linkedin.com/in/madhumitha4107/)
+
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -780,6 +782,19 @@ Special thanks to the following communities and organizations that contributed d
 - **National Stock Exchange (NSE) India** for serving as the foundation for financial market analysis.
 - **The Python Open Source Community** for developing outstanding libraries including Pandas, NumPy, FastAPI, Streamlit, Plotly, Scikit-learn, ReportLab, and Pytest.
 - Every open-source contributor whose work made this project possible.
+
+---
+
+# 👩‍💻 Portfolio Maintainer
+
+## Madhumitha M
+
+**Data Analytics | AI & Machine Learning**
+
+This repository is maintained and presented in my professional portfolio as part of my learning and internship project work. The original project documentation, sprint-wise daily progress, and original author details are retained.
+
+- **GitHub:** https://github.com/Madhum4107
+- **LinkedIn:** https://www.linkedin.com/in/madhumitha4107/
 
 ---
 
