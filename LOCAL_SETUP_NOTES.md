@@ -36,4 +36,4 @@ The preparation environment did not have Streamlit installed and could not reach
 
 ## Source and attribution
 
-This package retains the original FinSight N100 project README and attribution to Hashmil Muhammed. The original repository has no separate standard license file. This ZIP is intended for local study and portfolio review; obtain permission before republishing the original code or bundled datasets publicly. See `INTERNSHIP_PORTFOLIO_NOTES.md`.
+This package includes a reference FinSight N100 codebase and preserved project documentation. The source repository did not include a separate standard open-source license file. Obtain the necessary permission before republishing third-party source code or bundled datasets publicly. See `INTERNSHIP_PORTFOLIO_NOTES.md`.
