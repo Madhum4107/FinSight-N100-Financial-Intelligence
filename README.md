@@ -22,9 +22,7 @@
 
 
 
-###  **Live Web Application:** [https://finsight-n100.streamlit.app/](https://finsight-n100.streamlit.app/)
-
-<br>
+###  
 
 </div>
 
@@ -65,7 +63,7 @@
 - [🤝 Contributing](#-contributing)
 - [📜 License](#-license)
 - [🙏 Acknowledgements](#-acknowledgements)
-- [👨‍💻 Author Details](#-author-details)
+- [👩‍💻 Portfolio Maintainer](#-portfolio-maintainer)
 
 ---
 
@@ -87,8 +85,6 @@ The **Nifty 100 Financial Intelligence Platform** is an enterprise-grade, fully 
 
 **Project Duration :** 45 Days | 6 Sprints | 12 Modules | 120+ Technical Features  
 **Status :** `Completed - Production Ready v1.0` <br>
-**Live URL :** [https://finsight-n100.streamlit.app/](https://finsight-n100.streamlit.app/)
-
 ---
 
 ## ✨ Project Highlights
@@ -144,9 +140,8 @@ The **Nifty 100 Financial Intelligence Platform** is an enterprise-grade, fully 
 
 ## 🌐 Live Deployment & Running Locally
 
-### 🔗 Access Live App
-The interactive 9-page Streamlit Dashboard is publicly hosted and available at:
-👉 https://finsight-n100.streamlit.app/
+### 🔗 Access the Dashboard
+Run the dashboard locally using the setup instructions below.
 
 ### 💻 Running the Platform Locally
 This project features a fully interactive 9-screen multi-page Streamlit application powered by a FastAPI backend. You need two terminal windows to run the platform locally.
@@ -798,34 +793,17 @@ This repository is maintained and presented in my professional portfolio as part
 
 ---
 
-# 👨‍💻 Author
+# 👩‍💻 Portfolio Maintainer
 
-## Hashmil Muhammed
+## Madhumitha M
 
-**AI Engineer | Data Scientist | Data Analyst | Python Developer | Machine Learning Enthusiast**
+**B.E. Computer Science and Engineering (AI & ML)**  
+**Data Analytics | AI & Machine Learning**
 
-- 🎓 MCA — SCMS School of Engineering & Technology
-- 💻 Specializing in AI, Machine Learning, Data Engineering, Financial Analytics, and Full-Stack Development
-- 🌱 Passionate about building intelligent, scalable, and production-ready software solutions
+This repository is maintained as part of my learning and internship portfolio. The project was undertaken in a team-based Bluestock Fintech Data Analytics Internship context. My individual contribution should be described only for the tasks I personally completed and can explain.
 
-**Live Platform:** 
-https://finsight-n100.streamlit.app/
+- **GitHub:** [Madhumitha M](https://github.com/Madhum4107)
+- **LinkedIn:** [Madhumitha M](https://www.linkedin.com/in/madhumitha4107/)
+- **Email:** [madhum042007@gmail.com](mailto:madhum042007@gmail.com)
 
-**GitHub:**  https://github.com/Hashmil-Muhammed
-
-**LinkedIn:**
- https://www.linkedin.com/in/hashmil-muhammed08/
-
----
-
-<div align="center">
-
-### ⭐ If you found this project useful, consider giving it a Star.
-
-Thank you for visiting this repository and supporting the project.
-
-</div>
-
-
-
-
+**Project provenance:** This repository contains a reference project codebase and its preserved sprint-wise documentation. It should not be represented as wholly original, individually authored work without appropriate permission and evidence.
