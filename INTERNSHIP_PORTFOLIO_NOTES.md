@@ -1,24 +1,21 @@
-# N100 Financial Intelligence Platform — Internship Portfolio Notes
+# FinSight N100 — Internship Portfolio Notes
 
 ## Internship context
 
-This project is being documented as a team-based project experience from the Bluestock Fintech Data Analytics Internship. The project scope represented in the supplied codebase includes financial data ingestion and validation, SQLite storage, financial KPI analysis, company/sector screening, peer comparison, ML/NLP components, a FastAPI service, and a Streamlit dashboard.
+This project is presented in the context of a team-based Bluestock Fintech Data Analytics Internship. The supplied codebase covers financial data ingestion and validation, SQLite storage, financial KPI analysis, company and sector screening, peer comparison, ML/NLP components, a FastAPI service, and a Streamlit dashboard.
 
-Use only the tasks and modules you personally worked on when describing your individual contribution in a résumé or interview. Do not claim sole authorship of the entire platform or of code written by another contributor.
+Describe only the tasks and modules personally completed and confidently explainable in a résumé or interview. Do not claim sole authorship of the entire platform or of work completed by other contributors.
 
 ## Suggested résumé wording
 
 **Bluestock Fintech — Data Analyst Intern (2 months)**
 
-- Worked as part of a team on a Nifty 100 Financial Intelligence Platform for company-level and sector-level financial analysis.
+- Participated in a team-based Nifty 100 Financial Intelligence Platform project for company-level and sector-level financial analysis.
 - Project scope included financial statement data processing, KPI/ratio analysis, company screening, peer comparison, and interactive reporting.
-- Used Python, Pandas, SQL/SQLite, and the project’s analytics and dashboard workflow.
+- Worked with Python, Pandas, SQL/SQLite, and the project analytics and dashboard workflow.
 
-Adjust these bullets to match the work you can confidently explain and demonstrate.
+Use only the bullet points that accurately reflect your own contribution.
 
-## Source and attribution
+## Project provenance and public reuse
 
-The supplied reference codebase identifies **Hashmil Muhammed** as its author and links to the original repository:
-https://github.com/Hashmil-Muhammed/FinSight_N100-Nifty100_Financial_Intelligence_Platform
-
-The original author information and project README are retained. The source repository does not include a separate standard open-source license file. This package is prepared for local study and internship portfolio review; obtain permission from the original author before republishing the original source code or bundled datasets in a separate public repository.
+This repository contains a reference codebase and preserved project documentation. The source repository did not include a separate standard open-source license file. Do not present the entire codebase as wholly original work. Obtain the necessary permission before republishing third-party source code or bundled datasets in a separate public repository.
