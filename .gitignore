@@ -1,0 +1,15 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.ruff_cache/
+.mypy_cache/
+.DS_Store
