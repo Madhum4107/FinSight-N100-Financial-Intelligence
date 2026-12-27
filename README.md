@@ -784,19 +784,6 @@ Special thanks to the following communities and organizations that contributed d
 
 ## Madhumitha M
 
-**Data Analytics | AI & Machine Learning**
-
-This repository is maintained and presented in my professional portfolio as part of my learning and internship project work. The original project documentation, sprint-wise daily progress, and original author details are retained.
-
-- **GitHub:** https://github.com/Madhum4107
-- **LinkedIn:** https://www.linkedin.com/in/madhumitha4107/
-
----
-
-# 👩‍💻 Portfolio Maintainer
-
-## Madhumitha M
-
 **B.E. Computer Science and Engineering (AI & ML)**  
 **Data Analytics | AI & Machine Learning**
 
