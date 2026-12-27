@@ -2,7 +2,7 @@ import sqlite3
 import pandas as pd
 import streamlit as st
 
-from src.dashboard.utils.paths import DB_PATH
+from dashboard.utils.paths import DB_PATH
 
 
 @st.cache_data
